@@ -5,8 +5,24 @@ name = "pypi"
 
 [packages]
 django = "<5.3,>=5.2"
+djangorestframework = "*"
+django-countries = "*"
+django-phonenumber-field = {extras = ["phonenumbers"], version = "*"}
+drf-spectacular = "*"
+pillow = "*"
+argon2-cffi = "*"
+djoser = "*"
+django-filter = "*"
+django-celery-email = "*"
+django-celery-beat = "*"
+cloudinary = "*"
+python-dateutil = "*"
+psycopg2-binary = "*"
+python-dotenv = "*"
 
 [dev-packages]
+watchfiles = "*"
+black = "*"
 
 [requires]
 python_version = "3.13"
